@@ -1,11 +1,9 @@
 ## Discovering Ore Deposits
 To be able to mine any kind of ore, you must first discover a deposit. This can be achieved, in ascending order of efficacy, through the following ways:
 
-- Prospector's Pick
-- Ore Scanner
-- Seismic Reader
-
-<br>
+- [Prospector's Pick](https://github.com/kubulll/Factory1-Resources/wiki/Gameplay#prospectors-pick)
+- [Ore Scanner](https://github.com/kubulll/Factory1-Resources/wiki/Gameplay#ore-scanner)
+- [Seismic Reader](https://github.com/kubulll/Factory1-Resources/wiki/Gameplay#seismic-reader)
 
 #### Prospector's Pick
 To use the Prospector's Pick, simply right-click it on any block. It will then tell you if there are ores in the chunk.
