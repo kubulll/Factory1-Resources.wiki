@@ -8,7 +8,7 @@ To be able to mine any kind of ore, you must first discover a deposit. This can 
 #### Prospector's Pick
 To use the Prospector's Pick, simply right-click it on any block. It will then tell you if there are ores in the chunk.
 
-There are two tiers: normal and advanced - The normal one will just tell you whether there's ores or not, and it also has a chance to failing to discover existing ores. The advanced one always works and also tells you the rough size of the ore deposit. You will have to right-click multiple times to 
+There are two tiers: normal and advanced - The normal one will just tell you whether there's ores or not, and it also has a chance to failing to discover existing ores. The advanced one always works and also tells you the rough size of the ore deposit. You will have to right-click multiple times to see all the ore types that are present in a chunk (if there are multiple different types), as it can only display one at a time.
 
 #### Ore Scanner
 The Ore Scanner is a device that uses FE (Forge Energy) to scan for ores. To use it, you have to right-click it just like the Prospector's Pick. Like the Prospector's Pick, the Ore Scanner also has two tiers - normal and advanced. Both tiers are able to tell you which ores are present in the chunk at once, instead of having to right-click multiple times. The basic one only shows a rough measure of quantity of ore, whereas the advanced one shows the exact number of ore that is in the chunk.
