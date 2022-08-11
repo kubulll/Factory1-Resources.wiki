@@ -17,3 +17,20 @@ The Ore Scanner is a device that uses FE (Forge Energy) to scan for ores. To use
 The Seismic Reader is the most advanced way of searching for ore deposits. Upon right-clicking it, it opens a GUI. You will see it scan chunks and create a little minimap of the surrounding terrain. On the top left, you will see a slot. In this slot you insert the ore you want to search for, and it will show you if any of the chunks that were scanned onto the minimap contain the ore you put into the slot.
 
 ## Mining Ore Deposits
+To mine ore deposits, you need a drill. There's two types of drills: Burner and Electric.
+
+#### Burner Drill
+To make the Burner Drill, build a 2x2x2 cube of Burner Drill Component blocks. This is how the structure should be built: 
+![image](https://user-images.githubusercontent.com/55159077/184215455-696dad2a-3f19-4f3f-b648-3e13f9f5f28e.png)
+Once the final block is placed, it will assemble automatically. You will know if you built it correctly, because once assembled it will hide the blocks and render a 3D model instead, like this:
+![image](https://user-images.githubusercontent.com/55159077/184215711-02564dcc-a49b-4a2c-9907-de6eb0f5d64e.png)
+
+For the drill to work, make sure of multiple things:
+- The drill is built on top of valid blocks. (That only includes stone by default, however it is configurable, so if you're playing a modpack consult the modpack author first.)
+- An ore deposit exists at drill's location. (See [Discovering Ore Deposits](https://github.com/kubulll/Factory1-Resources/wiki/Gameplay#discovering-ore-deposits) for more info.)
+- You have to set an output face. To do this, shift-right-click any face of the drill. If you build an inventory like a chest next to your selected face, it will place the mined ores inside of there. If you don't do that, it will just throw the ores into the world as dropped items.
+- Right-click the drill to open its GUI. You will see two slots. The top one will take a drill head, whereas the bottom one will take fuel. Any Vanilla furnace fuel will work.
+
+Once assembled correctly and all of the above conditions are met, it should start mining. You will know that it's working because the rendered drill head will start spinning and spawning particles, and the drill should output mined blocks into the connected inventory as well as consume fuel. If you periodically scan for ores using one of the higher-tier methods that allows you to see the exact number of ores in a deposit, you should see said number drop.
+
+![image](https://user-images.githubusercontent.com/55159077/184216005-4f9ad0d6-d01e-40bd-a1dd-e3dde401eb4d.png)
